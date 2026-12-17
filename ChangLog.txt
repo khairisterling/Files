@@ -2,5 +2,7 @@ Dec 17:
 Make files
 - Khairi
     added a changelog files
+    added the calendar in the Project Management code
+    
 -Charles
     added Project management files
