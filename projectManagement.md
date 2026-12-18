@@ -2,4 +2,4 @@
 # Header
 Plan
 
-Schedual
+Schedule
